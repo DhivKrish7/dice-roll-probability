@@ -12,6 +12,9 @@ A simple python program (similar to coin-toss-probability, this time with 6 vari
 1. Random
 2. Matplotlib
 
+## Useful-links
+1. https://en.wikipedia.org/wiki/Law_of_large_numbers
+
 Thankyou!
 
 https://www.linkedin.com/in/dhivkrish7/
